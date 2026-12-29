@@ -17,11 +17,11 @@
 #include "Arduino.h"
 #include "LibPrintf.h"
 
+#include "utility/pv_audio_rec.h"
+#include "pv_cobra.h"
+
 namespace picovoice {
 namespace cobra {
-
-#include "pv_cobra.h"
-#include "utility/pv_audio_rec.h"
 
 /**
  * Getter for boards' unique identifier (UUID)
